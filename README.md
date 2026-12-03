@@ -1,3 +1,8 @@
+> [!IMPORTANT]
+> **This is a fork.** Branch `local-proxy-fallback` lets a self-hosted instance replace the
+> app's fallback to the public `proxy.hoppscotch.io` with its own proxy.
+> See [FORK.md](FORK.md) for why the fork exists and how to build the image from source.
+
 <div align="center">
   <a href="https://hoppscotch.io">
     <img
