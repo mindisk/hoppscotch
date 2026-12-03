@@ -58,6 +58,11 @@ git clone https://github.com/mindisk/hoppscotch.git
 cd hoppscotch
 git switch local-proxy-fallback
 
+# Required: the frontend build reads VITE_BASE_URL from .env (upstream CI does the same).
+# Without it, the build fails with "Cannot read properties of undefined (reading 'endsWith')".
+# The example values are placeholders; the container replaces them at startup.
+cp .env.example .env
+
 # All-in-one image: app, admin dashboard and backend in one container
 docker build -f prod.Dockerfile --target aio -t hoppscotch-local:latest .
 ```
